@@ -2,17 +2,18 @@ This activity explores forensic uses of DNA barcoding and DNA reference datasets
 
 Prework can be run as a stand-alone activity.
 
-Duration:
+**Duration**
 
 - Prework: Approximately 30 minutes
 
 - Lab: Approximately 1 hour (help us improve this estimate!)
 
-Learning Objectives
-1. Consider the legal and biological consequences of using DNA barcoding as part of forensic investigations.
+**Learning Objectives**
 
-2. Use online tools to compare sequence in fasta format to DNA barcoding reference databases.
+- Consider the legal and biological consequences of using DNA barcoding as part of forensic investigations.
 
-3. Explore species identification via DNA barcoding.
+- Use online tools to compare sequence in fasta format to DNA barcoding reference databases.
 
-4. Interpret DNA barcoding results within the framework of a forensic DNA investigation.
+- Explore species identification via DNA barcoding.
+
+- Interpret DNA barcoding results within the framework of a forensic DNA investigation.
