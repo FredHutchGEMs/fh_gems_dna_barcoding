@@ -1,30 +1,19 @@
-# 💎 GEMs OTTR Template
+# {Module Name}
 
-The goal of this template is to make it easier to make consistently structured modules for the Genomics Education Modules (GEMs) Program, a collaborative project between Fred Hutch Cancer Center and community college faculty partners.
+This source code renders the module [{Module name}]({url the module renders to}). This Module is part of the Genomics Education Modules (GEMs) Program, led by Fred Hutch Cancer Center. You can find out more about the project at <genomicseducation.org>.
 
-Our team focuses specifically on [genomic data science](https://www.genome.gov/about-genomics/fact-sheets/Genomic-Data-Science), an interdisciplinary field that combines both biology and computational skills. Here, you will be able to find links to our modules to use in the classroom or workplace.
+If you would like to contribute to this material, file a GitHub issue or pull request in this repository or get in touch with us at **gems at fredhutch.org**.
 
-Find out more about us and download resources on our website. GEMs is funded by the National Human Genome Research Institute [1R25HG013489](https://reporter.nih.gov/search/SjWuEKrSVEGVaHvRb9L-vg/project-details/10854368).
+## About this module
 
-🦦 This repository is based on a template from [ottrproject.org](https://www.ottrproject.org/getting_started.html). 
+This module introduces {info on what this module introduces}.
 
-## Content pages
+## Learning objectives
 
-| File | What to change |
-| --- | --- |
-| `index.qmd` | Homepage; embeds subpages automatically |
-| `_description.qmd` | subpage with module description |
-| `_learning_objectives.qmd` | subpage with learning objectives |
-| `_timing.qmd` | subpage with timing, prereqs |
-| `_reqd_materials.qmd` | subpage with required materials |
-| `_evaluation.qmd` | subpage with links to surveys |
-| `instructor_materials.qmd` | Instructor-facing materials |
-| `adapt_materials.qmd` | "Adapting this Activity" guidance |
+{List learning objectives}
 
-## Cheatsheet
+## Encountering problems?
 
-Refer to the [cheatsheet](https://www.ottrproject.org/cheatsheets/ottr_quarto_website.html) for a quick reference on building your website with OTTR.
+If you are encountering any problems with this module, please file a GitHub issue or contact us at **gems at fredhutch.org**.
 
-## Contributing
-
-Contributions are welcome. Please read the [OTTR contributing guide](https://github.com/ottrproject/.github/blob/main/CONTRIBUTING.md).
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />All materials in this course are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a> unless noted otherwise.
